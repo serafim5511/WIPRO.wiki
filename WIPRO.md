@@ -13,6 +13,7 @@ Exemplo body envio:
   "dataInicio": "2012-07-21",
   "dataFim": "2013-07-21"
 }`
+
 Basta fazer request da requisição gerar e retornar controle de fila.
 
 No projeto Desafio2.1 foi desenvolvido um serviço console que vai fazer a consulta automaticamente cada 2 minutos e gerar um csv do retorno da cotação.
